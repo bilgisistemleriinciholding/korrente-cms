@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_contact_details",
+  "info": {
+    "displayName": "contact-detail"
+  },
+  "options": {},
+  "attributes": {
+    "iconKey": {
+      "type": "enumeration",
+      "enum": [
+        "email",
+        "phone",
+        "location",
+        "hours"
+      ]
+    },
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

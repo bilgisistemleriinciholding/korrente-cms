@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_visibilities",
+  "info": {
+    "singularName": "page-visibility",
+    "pluralName": "page-visibilities",
+    "displayName": "Page Visibility"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "solutionsEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "technologyEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "projectsEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "newsEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "contactEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "calculatorEnabled": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_capability_cards",
+  "info": {
+    "displayName": "capability-card"
+  },
+  "options": {},
+  "attributes": {
+    "iconKey": {
+      "type": "enumeration",
+      "enum": [
+        "forecasting",
+        "dispatch",
+        "maintenance",
+        "integration"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

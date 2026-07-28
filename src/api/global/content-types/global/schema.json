@@ -1,0 +1,66 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "Global"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "ctaEyebrow": {
+      "type": "string"
+    },
+    "ctaHeading": {
+      "type": "string"
+    },
+    "ctaSubhead": {
+      "type": "text"
+    },
+    "ctaButtonLabel": {
+      "type": "string"
+    },
+    "ctaButtonLink": {
+      "type": "string"
+    },
+    "ctaEmail": {
+      "type": "string"
+    },
+    "impactEyebrow": {
+      "type": "string"
+    },
+    "impactHeading": {
+      "type": "string"
+    },
+    "impactStats": {
+      "type": "component",
+      "component": "shared.stat",
+      "repeatable": true
+    },
+    "footerTagline": {
+      "type": "text"
+    },
+    "copyrightText": {
+      "type": "string"
+    },
+    "seoTitle": {
+      "type": "string"
+    },
+    "seoDescription": {
+      "type": "text"
+    },
+    "seoOgImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

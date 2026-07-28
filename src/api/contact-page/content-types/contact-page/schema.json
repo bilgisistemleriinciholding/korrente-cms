@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_pages",
+  "info": {
+    "singularName": "contact-page",
+    "pluralName": "contact-pages",
+    "displayName": "Contact Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroEyebrow": {
+      "type": "string"
+    },
+    "heroHeading": {
+      "type": "string"
+    },
+    "heroSubhead": {
+      "type": "text"
+    },
+    "directHeading": {
+      "type": "string"
+    },
+    "responseNote": {
+      "type": "string"
+    },
+    "details": {
+      "type": "component",
+      "component": "shared.contact-detail",
+      "repeatable": true
+    }
+  }
+}

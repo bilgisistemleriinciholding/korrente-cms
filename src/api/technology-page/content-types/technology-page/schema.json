@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "technology_pages",
+  "info": {
+    "singularName": "technology-page",
+    "pluralName": "technology-pages",
+    "displayName": "Technology Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroEyebrow": {
+      "type": "string"
+    },
+    "heroHeading": {
+      "type": "string"
+    },
+    "platformEyebrow": {
+      "type": "string"
+    },
+    "platformHeading": {
+      "type": "string"
+    },
+    "heroSubhead": {
+      "type": "text"
+    },
+    "platformSubhead": {
+      "type": "text"
+    },
+    "capabilities": {
+      "type": "component",
+      "component": "shared.capability-card",
+      "repeatable": true
+    }
+  }
+}

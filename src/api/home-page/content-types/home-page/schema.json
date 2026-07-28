@@ -1,0 +1,114 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroHeadingLine1": {
+      "type": "string"
+    },
+    "heroHeadingHighlight": {
+      "type": "string"
+    },
+    "heroHeadingLine2": {
+      "type": "string"
+    },
+    "heroSubhead": {
+      "type": "text"
+    },
+    "heroCtaLabel": {
+      "type": "string"
+    },
+    "heroCtaLink": {
+      "type": "string"
+    },
+    "trustedLabel": {
+      "type": "string"
+    },
+    "whoEyebrow": {
+      "type": "string"
+    },
+    "whoHeadingStart": {
+      "type": "string"
+    },
+    "whoHeadingHighlight": {
+      "type": "string"
+    },
+    "whoHeadingEnd": {
+      "type": "string"
+    },
+    "whoLinkLabel": {
+      "type": "string"
+    },
+    "whoLinkUrl": {
+      "type": "string"
+    },
+    "doEyebrow": {
+      "type": "string"
+    },
+    "doHeading": {
+      "type": "string"
+    },
+    "doCtaLabel": {
+      "type": "string"
+    },
+    "doCtaLink": {
+      "type": "string"
+    },
+    "whyEyebrow": {
+      "type": "string"
+    },
+    "whyHeading": {
+      "type": "string"
+    },
+    "whoBody2": {
+      "type": "text"
+    },
+    "doSubhead": {
+      "type": "text"
+    },
+    "whySubhead": {
+      "type": "text"
+    },
+    "featureCards": {
+      "type": "component",
+      "component": "shared.feature-cards",
+      "repeatable": true
+    },
+    "logos": {
+      "type": "component",
+      "component": "shared.logo",
+      "repeatable": true
+    },
+    "reasons": {
+      "type": "component",
+      "component": "shared.numbered-item",
+      "repeatable": true
+    },
+    "whoBody1": {
+      "type": "text"
+    },
+    "partnersEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "partnersEyebrow": {
+      "type": "string"
+    },
+    "partnersHeading": {
+      "type": "string"
+    },
+    "testimonials": {
+      "type": "component",
+      "component": "shared.testimonials",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solutions",
+  "info": {
+    "singularName": "solution",
+    "pluralName": "solutions",
+    "displayName": "Solution"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "order": {
+      "type": "integer"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "titleEn"
+    },
+    "iconKey": {
+      "type": "enumeration",
+      "enum": [
+        "solar",
+        "wind",
+        "storage",
+        "grid ",
+        "hydrogen",
+        "advisory"
+      ]
+    },
+    "titleEn": {
+      "type": "string"
+    },
+    "taglineEn": {
+      "type": "text"
+    },
+    "descriptionEn": {
+      "type": "text",
+      "maxLength": 710
+    },
+    "statValue": {
+      "type": "string"
+    },
+    "statUnit": {
+      "type": "string"
+    },
+    "statLabelEn": {
+      "type": "string"
+    },
+    "feature": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

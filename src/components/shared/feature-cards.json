@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_feature_cards",
+  "info": {
+    "displayName": "icon-card"
+  },
+  "options": {},
+  "attributes": {
+    "iconKey": {
+      "type": "enumeration",
+      "enum": [
+        "storage",
+        "integration",
+        "europe",
+        "sustainable"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

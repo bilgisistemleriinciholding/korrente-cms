@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": {
+    "singularName": "article",
+    "pluralName": "articles",
+    "displayName": "Article"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "titleEn": {
+      "type": "string"
+    },
+    "excerptEn": {
+      "type": "text"
+    },
+    "categoryEn": {
+      "type": "string"
+    },
+    "readingTimeEn": {
+      "type": "string"
+    },
+    "date": {
+      "type": "date"
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "titleEn"
+    },
+    "bodyEn": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  }
+}

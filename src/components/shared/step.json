@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_steps",
+  "info": {
+    "displayName": "step"
+  },
+  "options": {},
+  "attributes": {
+    "titleEn": {
+      "type": "string",
+      "maxLength": 30
+    },
+    "descriptionEn": {
+      "type": "text",
+      "maxLength": 140
+    }
+  },
+  "config": {}
+}

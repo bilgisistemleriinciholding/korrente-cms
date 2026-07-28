@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "solutions_pages",
+  "info": {
+    "singularName": "solutions-page",
+    "pluralName": "solutions-pages",
+    "displayName": "Solutions Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "eyebrowEn": {
+      "type": "string"
+    },
+    "headingEn": {
+      "type": "string"
+    },
+    "subheadEn": {
+      "type": "text"
+    },
+    "deliveryEyebrowEn": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "steps": {
+      "type": "component",
+      "component": "shared.step",
+      "repeatable": true
+    }
+  }
+}

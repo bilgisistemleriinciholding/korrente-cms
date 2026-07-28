@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_features",
+  "info": {
+    "displayName": "feature"
+  },
+  "options": {},
+  "attributes": {
+    "en": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
